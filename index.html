@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hamdi Asuni | Portfolio</title>
-<link rel="stylesheet" href="NewCss.css">
+<link rel="stylesheet" href="Beauty.css">
 
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -27,8 +27,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 </nav>
 
 <!-- HERO SECTION -->
-<!-- HERO SECTION -->
-
 <section id="home" class="hero">
 
     <div class="hero-content">
@@ -64,11 +62,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 
         <div class="socials">
 
-            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="https://www.github.com/B-Boy-Star"><i class="fab fa-github"></i></a>
 
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/humble-boy-951864374"><i class="fab fa-linkedin"></i></a>
 
-            <a href="#"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:humbleboy6196@gmail.com"><i class="fas fa-envelope"></i></a>
 
         </div>
 
@@ -86,6 +84,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     </div>
 
 </section>
+
 <!-- ABOUT -->
 <section id="about">
 
@@ -277,13 +276,128 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 
     <h2 class="section-title">Contact Me</h2>
 
-    <div class="card">
+    <div class="contact-wrapper">
 
-        <p>Email: "mailto:hamdiasuni.2003@gmail.com</p>
+        <!-- MESSAGE FORM (no JavaScript needed) -->
+        <form class="contact-form"
+              action="https://formspree.io/f/xeakjqbw"
+              method="POST">
 
-        <p>Phone: +251 xxx xxx xxx</p>
+            <h3><i class="fas fa-paper-plane"></i> Send me a message</h3>
 
-        <p>Location: Ethiopia</p>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="So I can reply to you" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Write your message here..."
+                          required></textarea>
+            </div>
+
+            <!-- Subject line of the email I receive -->
+            <input type="hidden" name="_subject"
+                   value="New message from your portfolio website">
+
+            <!-- Spam trap: real visitors never see or fill this -->
+            <input type="text" name="_gotcha"
+                   style="display:none" tabindex="-1" autocomplete="off">
+
+            <button type="submit" class="btn send-btn">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+        <!-- INFO + SOCIALS -->
+        <div class="contact-info">
+
+            <h3>Let's connect</h3>
+
+            <p class="contact-text">
+                Have a project, an idea, or just want to say hello?
+                Send me a message or find me on any of these platforms.
+            </p>
+
+            <p class="contact-line">
+                <i class="fas fa-location-dot"></i> Ethiopia
+            </p>
+
+            <p class="contact-line">
+                <i class="fas fa-phone"></i> +251 xxx xxx x17
+            </p>
+
+            <h4 class="follow-title">Follow me</h4>
+
+            <div class="social-links">
+
+                <a href="https://www.instagram.com/humble.me01" target="_blank" rel="noopener"
+                   class="instagram" aria-label="Instagram"
+                   style="--c:#e1306c">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/1DyFzgYYvK/" target="_blank" rel="noopener"
+                   class="facebook" aria-label="Facebook"
+                   style="--c:#1877f2">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@liveabwoy" target="_blank" rel="noopener"
+                   class="tiktok" aria-label="TikTok"
+                   style="--c:#ff0050">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+                <a href="https://www.youtube.com/@Motivationaldose-relief" target="_blank" rel="noopener"
+                   class="youtube" aria-label="YouTube"
+                   style="--c:#ff0000">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="https://t.me/Humble_mann" target="_blank" rel="noopener"
+                   class="telegram" aria-label="Telegram"
+                   style="--c:#229ed9">
+                    <i class="fab fa-telegram"></i>
+                </a>
+
+                <a href="#" target="_blank" rel="noopener"
+                   class="whatsapp" aria-label="WhatsApp"
+                   style="--c:#25d366">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/humble-boy-951864374" target="_blank" rel="noopener"
+                   class="linkedin" aria-label="LinkedIn"
+                   style="--c:#0a66c2">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://www.github.com/B-Boy-Star" target="_blank" rel="noopener"
+                   class="github" aria-label="GitHub"
+                   style="--c:#8b5cf6">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="#" target="_blank" rel="noopener"
+                   class="x-twitter" aria-label="X (Twitter)"
+                   style="--c:#1d9bf0">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+            </div>
+
+        </div>
 
     </div>
 
@@ -301,7 +415,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     </p>
 
     <p>
-        © 2026 All Rights Reserved
+        &copy; 2026 All Rights Reserved
     </p>
 
 </footer>
